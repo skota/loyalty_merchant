@@ -10,7 +10,7 @@ void main() {
     await tester.pumpWidget(MerchantApp(router: createRouter()));
     await tester.pumpAndSettle();
 
-    expect(find.text('Merchant Home'), findsOneWidget);
+    expect(find.text('Add Sale'), findsOneWidget);
     expect(find.byType(BottomNavigationBar), findsOneWidget);
     expect(find.byType(FloatingActionButton), findsOneWidget);
   });
