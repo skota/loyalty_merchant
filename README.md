@@ -1,6 +1,6 @@
 # loyaltytruck
 
-Merchant Flutter scaffold for the Burrito Bus loyalty system.
+Foodtruck app for the book "Practical Flutter and Phoenix" book.
 
 ## Foundation included
 
